@@ -11,10 +11,10 @@
 **Software Engineer & Quantitative Developer**  
 *Python • C++ • kdb+/q*
 
-[![Website](https://img.shields.io/badge/isaiahiruoha.com-000?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://isaiahiruoha.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/isaiahiruoha)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:isaiahiruoha@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1n0a8gj1Dlw2YS4qFNtfBll83eLOS51V6/view?usp=sharing)
+[![Website](https://img.shields.io/badge/Website-24292f?style=for-the-badge)](https://isaiahiruoha.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292f?style=for-the-badge)](https://linkedin.com/in/isaiahiruoha)
+[![Email](https://img.shields.io/badge/Email-24292f?style=for-the-badge)](mailto:isaiahiruoha@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-24292f?style=for-the-badge)](https://drive.google.com/file/d/1n0a8gj1Dlw2YS4qFNtfBll83eLOS51V6/view?usp=sharing)
 
 </div>
 
